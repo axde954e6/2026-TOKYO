@@ -153,6 +153,12 @@
     .stop-time { color: var(--road); font-weight: 900; font-size: .86rem; }
     .stop strong { display: block; margin-bottom: 2px; }
     .stop p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .plan-wrap { margin-top: 10px; overflow-x: auto; }
+    .hakone-plan { width: 100%; border-collapse: collapse; font-size: .86rem; line-height: 1.5; }
+    .hakone-plan th, .hakone-plan td { padding: 7px 6px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
+    .hakone-plan thead th { background: var(--sky); color: var(--night); }
+    .hakone-plan tbody th { width: 4.6em; background: var(--mist); color: var(--night); }
+    .hakone-plan td[colspan] { text-align: center; }
     .links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
     .btn { min-height: 36px; display: inline-flex; align-items: center; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: #e7edf5; color: var(--night); text-decoration: none; font-weight: 800; font-size: .86rem; }
     .top-button { position: fixed; right: 16px; bottom: 16px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--accent); color: white; text-decoration: none; box-shadow: 0 4px 14px rgba(24,42,74,.26); }
@@ -328,28 +334,29 @@
 
     <section class="day" id="d1228">
       <h2>2026/12/28（一）｜箱根一日遊・寶可夢中心・銀座晚餐</h2>
-      <p class="route">東京 → 小田原 → 元箱根・箱根神社 → 海賊船 → 大涌谷 → 強羅 → 小田原 → 東京 → 寶可夢中心 DX → 銀座 → 淺草</p>
+      <p class="route">東京 → 小田原 → 箱根湯本 → 大涌谷／箱根神社（看天氣）→ 箱根湯本 → 小田原 → 東京 → 寶可夢中心 DX → 銀座 → 淺草</p>
       <div class="meta-row"><span class="tag city">箱根</span><span class="tag">新幹線</span><span class="tag">寶可夢中心</span><span class="tag">涮涮鍋晚餐</span><span class="tag sleep">格拉斯麗淺草</span></div>
       <div class="items">
         <article class="item"><div class="topline"><span class="time reserved">08:27</span><span class="what">新幹線 こだま809 東京 → 小田原 <span class="booking-date">已預約</span></span></div><p class="note"><mark class="hl">08:27 東京發</mark> → 小田原 09:00，14 號車 5D/E（smartEX）。淺草搭銀座線到神田轉 JR 到東京，約 25 分。</p></article>
-        <article class="item"><div class="topline"><span class="time">上午</span><span class="what">小田原 → 元箱根港</span></div><p class="note">小田原站買箱根周遊券，搭箱根登山巴士約 1 小時。<mark class="hl">別搭伊豆箱根巴士，周遊券不能用</mark>。</p><div class="links"><a class="btn" href="https://www.hakonenavi.jp/international/tw/discount_passes/free_pass" target="_blank" rel="noreferrer">箱根周遊券</a></div></article>
         <article class="item">
-          <div class="topline"><span class="time">上午～中午</span><span class="what">元箱根</span></div>
-          <div class="stop-list">
-            <div class="stop"><span class="stop-time">先</span><div><strong>箱根神社・平和鳥居</strong><p>湖邊的鳥居是拍照重點。</p></div></div>
-            <div class="stop"><span class="stop-time">中午</span><div><strong>元箱根午餐</strong><p>港口周邊吃。</p></div></div>
+          <div class="topline"><span class="time">上午～下午</span><span class="what">箱根周遊（看天氣選順走／逆走）</span></div>
+          <p class="note">小田原站先買箱根周遊券，09:24 搭登山線到箱根湯本，看天氣決定方向：<mark class="hl">早上晴朗走順走，先去大涌谷看富士山</mark>；多雲走逆走，先去箱根神社。兩條都回到湯本，早到就逛湯本商店街。</p>
+          <div class="plan-wrap">
+            <table class="hakone-plan">
+              <thead><tr><th></th><th>順走（先大涌谷）</th><th>逆走（先箱根神社）</th></tr></thead>
+              <tbody>
+                <tr><th>小田原 → 湯本</th><td colspan="2">登山線 <strong>09:24</strong> → 09:39 到（下一班 09:46）<br>09:09、09:39 是浪漫特快，不要搭</td></tr>
+                <tr><th>湯本出發</th><td>登山電車 <strong>09:51</strong> → 強羅<br>下一班 10:11</td><td>K 線巴士 <strong>09:45</strong> → 元箱根港<br>下一班 10:10</td></tr>
+                <tr><th>第一站</th><td>大涌谷（黑蛋、富士山）</td><td>箱根神社・平和鳥居＋午餐</td></tr>
+                <tr><th>海賊船</th><td>桃源台 <strong>12:40</strong> → 元箱根港<br>下一班 13:15</td><td>元箱根港 <strong>12:10</strong> → 桃源台<br>下一班 12:45</td></tr>
+                <tr><th>第二站</th><td>箱根神社・平和鳥居＋午餐<br><mark class="hl">最晚 16:00 離開</mark></td><td>大涌谷（黑蛋、富士山）<br><mark class="hl">最晚 15:00 離開</mark>（纜車 16:15 停駛）</td></tr>
+                <tr><th>回到湯本</th><td>K 線巴士 元箱根港 → 湯本，約 35 分<br>最晚 16:05 發</td><td>纜車 → 早雲山 → 登山纜車 → 強羅 → 登山電車 → 湯本<br>最晚 15:50 從強羅發</td></tr>
+                <tr><th>湯本 → 小田原</th><td colspan="2">早到逛湯本商店街<br><strong>最晚約 16:59 發</strong>，17:15 前到小田原</td></tr>
+              </tbody>
+            </table>
           </div>
-          <div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hakone+Shrine" target="_blank" rel="noreferrer">箱根神社 Google Maps</a></div>
-        </article>
-        <article class="item">
-          <div class="topline"><span class="time">下午</span><span class="what">海賊船・大涌谷・下山</span></div>
-          <div class="stop-list">
-            <div class="stop"><span class="stop-time">接著</span><div><strong>海賊船 元箱根港 → 桃源台</strong><p>蘆之湖橫渡。</p></div></div>
-            <div class="stop"><span class="stop-time reserved">15:00 前</span><div><strong>空中纜車到大涌谷</strong><p>黑蛋、看富士山。<mark class="hl">最晚 15:00 離開，冬季纜車 16:15 停駛</mark>。</p></div></div>
-            <div class="stop"><span class="stop-time">下山</span><div><strong>早雲山 → 登山纜車 → 強羅 → 登山電車到小田原</strong><p>有時間可在箱根湯本逛。</p></div></div>
-          </div>
-          <p class="note">當天早上先查箱根ナビ纜車運行；停駛就從桃源台搭巴士下山。大涌谷海拔約 1000m，注意保暖。</p>
-          <div class="links"><a class="btn" href="https://www.hakonenavi.jp/" target="_blank" rel="noreferrer">箱根ナビ</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Owakudani" target="_blank" rel="noreferrer">大涌谷 Google Maps</a></div>
+          <p class="note"><mark class="hl">別搭伊豆箱根巴士，周遊券不能用</mark>。當天早上先查箱根ナビ纜車運行，停駛就從桃源台搭巴士；大涌谷約 1000m，注意保暖。</p>
+          <div class="links"><a class="btn" href="https://www.hakonenavi.jp/" target="_blank" rel="noreferrer">箱根ナビ</a><a class="btn" href="https://www.hakonenavi.jp/international/tw/discount_passes/free_pass" target="_blank" rel="noreferrer">箱根周遊券</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Owakudani" target="_blank" rel="noreferrer">大涌谷 Google Maps</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hakone+Shrine" target="_blank" rel="noreferrer">箱根神社 Google Maps</a></div>
         </article>
         <article class="item"><div class="topline"><span class="time reserved">17:44</span><span class="what">新幹線 こだま834 小田原 → 東京 <span class="booking-date">已預約</span></span></div><p class="note"><mark class="hl">17:44 小田原發</mark> → 東京 18:18，12 號車 17D/E。smartEX 發車前可免費改班次。</p></article>
         <article class="item"><div class="topline"><span class="time">晚上</span><span class="what">寶可夢中心 TOKYO DX（日本橋高島屋）</span></div><p class="note">東京站步行約 5 分，東館 5F，營業至 21:00。逛完銀座線日本橋 → 銀座，步行到銀座七丁目。</p><div class="links"><a class="btn" href="https://maps.app.goo.gl/wSNpuKpJY3erR6ub8" target="_blank" rel="noreferrer">Google Maps</a></div></article>
