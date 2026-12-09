@@ -16,7 +16,7 @@
 - 不確定的資訊寫「以官網為準」，不要寫成長篇推測。
 - 已預約的餐廳／門票：只寫入場時間（用 `<mark class="hl">HH:MM 入場</mark>` 顯著標記）和吃什麼／價格；不寫用餐時長，不放預約編號、人名、電話、email。
 
-- 逛街商圈（多棟、多店家）用神戶網頁梅田那種格式：一張 `.item` 卡＋`.shopping-list`，每棟一個 `.store-group`（blue/green/purple/orange/rose），店家用 `.store-chip` 連 Google Maps；口袋名單用 rose 的「📝 口袋名單」。
+- 逛街商圈（多棟、多店家）用神戶網頁梅田那種格式：一張 `.item` 卡＋`.shopping-list`，每棟一個 `.store-group`（配色跟東京網頁的藍色系一致，不用神戶的多色；口袋名單用 rose 灰色），店家用 `.store-chip` 連 Google Maps；口袋名單用 rose 的「📝 口袋名單」。
 
 ## 流程
 - 使用者要求修改時：改完直接 commit 並 push 到 `main`（跟神戶網頁一樣），不開分支、不開 PR、不用再問。
