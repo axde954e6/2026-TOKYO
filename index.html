@@ -188,6 +188,11 @@
       .stop { grid-template-columns: 70px minmax(0,1fr); gap: 8px; }
       .flight-card .topline { display: flex; flex-wrap: wrap; }
     }
+    .day summary { display: flex; align-items: baseline; gap: 9px; cursor: pointer; list-style: none; }
+    .day summary::-webkit-details-marker { display: none; }
+    .day summary::before { content: "▶"; color: var(--road); font-size: 1rem; }
+    .day details[open] > summary::before { content: "▼"; }
+    .day details:not([open]) h2 { margin: 0; }
   </style>
 </head>
 <body>
@@ -259,7 +264,8 @@
     </section>
 
     <section class="day" id="d1224">
-      <h2>2026/12/24（四）｜19:00 抵達東京</h2>
+      <details open>
+        <summary><h2>2026/12/24（四）｜19:00 抵達東京</h2></summary>
       <p class="route">桃園 → 成田機場 → 新宿 → 飯店入住</p>
       <div class="meta-row"><span class="tag city">抵達日</span><span class="tag">電車</span><span class="tag sleep">新宿住宿</span></div>
       <div class="items">
@@ -274,10 +280,12 @@
         <article class="item"><div class="topline"><span class="time reserved">20:47</span><span class="what">N’EX 成田特快 52 號直達新宿 <span class="booking-date">已預約</span> <span class="kkday-tag">JR-EAST 電子票</span></span></div><p class="note"><mark class="hl">20:47 發車</mark> T2・3 站 1 號月台 → 新宿 22:09<br><strong>10 號車 5A、5B</strong><br>不用取票，各自用 Suica 刷 JR 閘門進站（扣基本車資）。</p><p class="note">備案：<strong>Klook N’EX 54 號 21:47</strong> → 新宿 23:12，要先取票。<br>電子票改班次要先取消再重訂，前一天 21:00 後取消要手續費。</p><div class="links"><a class="btn" href="https://www.eki-net.com/zh-CHT/jreast-train-reservation/reserve/wb/ApplicationHistoryList/Index" target="_blank" rel="noreferrer">🎫 JR-EAST 訂票紀錄</a><a class="btn" href="https://www.klook.com/zh-TW/notice_content/25816/" target="_blank" rel="noreferrer">🎫 Klook 備案領票教學</a></div></article>
         <article class="item"><div class="topline"><span class="time">晚上</span><span class="what">新宿站前往格拉斯麗新宿酒店</span></div><p class="note">新宿站步行約 15 分。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Gracery+Shinjuku" target="_blank" rel="noreferrer">Google Maps</a></div></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1225">
-      <h2>2026/12/25（五）｜池袋吉伊卡哇樂園・原宿・六本木聖誕夜景</h2>
+      <details open>
+        <summary><h2>2026/12/25（五）｜池袋吉伊卡哇樂園・原宿・六本木聖誕夜景</h2></summary>
       <p class="route">新宿 → 池袋 吉伊卡哇樂園 → 太陽城或池袋周邊午餐 → 原宿 吉伊卡哇麵包店 → 六本木 Hills → 櫸坂・毛利庭園點燈</p>
       <div class="meta-row"><span class="tag city">池袋・原宿</span><span class="tag city">六本木</span><span class="tag">Christmas Hills</span><span class="tag">聖誕點燈</span><span class="tag sleep">新宿住宿</span></div>
       <div class="items">
@@ -296,10 +304,12 @@
         <article class="item"><div class="topline"><span class="time">晚餐後</span><span class="what">六本木けやき坂「SNOW &amp; BLUE」聖誕點燈</span></div><p class="note">從 TV 朝日前望向坡中央，拍藍白燈樹＋東京鐵塔。只到 12/25、22:00 熄燈。</p><div class="links"><a class="btn" href="https://maps.app.goo.gl/bzw1FcgLqK1isr1j6" target="_blank" rel="noreferrer">櫸坂取景地 Google Maps</a></div></article>
         <article class="item"><div class="topline"><span class="time">最後</span><span class="what">毛利庭園夜間 Illumination → 返回飯店</span></div><p class="note">步行即到，點燈到 23:00，之後回新宿。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mohri+Garden+Roppongi" target="_blank" rel="noreferrer">毛利庭園 Google Maps</a></div></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1226">
-      <h2>2026/12/26（六）｜皇居 → 豐洲 La Vista</h2>
+      <details open>
+        <summary><h2>2026/12/26（六）｜皇居 → 豐洲 La Vista</h2></summary>
       <p class="route">新宿（行李配送）→ 皇居 → 東御苑 → 丸之內午餐 → La Vista 東京灣 → 台場夕陽・煙火・燈光</p>
       <div class="meta-row"><span class="tag city">皇居</span><span class="tag">東御苑</span><span class="tag">展望露天風呂</span><span class="tag">台場煙火</span><span class="tag sleep">La Vista 東京灣</span></div>
       <div class="items">
@@ -326,10 +336,12 @@
         </article>
         <article class="item"><div class="topline"><span class="time">晚上</span><span class="what">飯店內放鬆</span></div><p class="note">頂樓露天風呂、足湯看東京灣夜景，有夜鳴拉麵。晚餐在飯店或隔壁千客萬來。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1227">
-      <h2>2026/12/27（日）｜行李配送 → 澀谷・SHIBUYA SKY・青之洞窟</h2>
+      <details open>
+        <summary><h2>2026/12/27（日）｜行李配送 → 澀谷・SHIBUYA SKY・青之洞窟</h2></summary>
       <p class="route">La Vista（行李配送）→ 澀谷午餐・逛街 → SHIBUYA SKY 夕陽夜景 → 青之洞窟 → 淺草</p>
       <div class="meta-row"><span class="tag city">澀谷</span><span class="tag">夜景</span><span class="tag">點燈</span><span class="tag sleep">格拉斯麗淺草</span></div>
       <div class="items">
@@ -346,10 +358,12 @@
         <article class="item"><div class="topline"><span class="time">17:30 後</span><span class="what">青之洞窟 SHIBUYA</span></div><p class="note">公園通り走到代々木公園ケヤキ並木，17:00–22:00 點燈。<mark class="hl">12/27 是最後一天，人會很多</mark>。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ao+no+Dokutsu+Shibuya+Yoyogi+Park+Keyaki+Namiki" target="_blank" rel="noreferrer">Google Maps</a></div></article>
         <article class="item"><div class="topline"><span class="time">晚上</span><span class="what">澀谷晚餐 → 銀座線回淺草入住</span></div><p class="note">銀座線直達淺草，約 30 分。</p><p class="note"><mark class="hl">20:00 後</mark>到格拉斯麗淺草櫃檯辦理入住，順便領取 Airporter 配送的行李。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1228">
-      <h2>2026/12/28（一）｜箱根一日遊・寶可夢中心・銀座晚餐</h2>
+      <details open>
+        <summary><h2>2026/12/28（一）｜箱根一日遊・寶可夢中心・銀座晚餐</h2></summary>
       <p class="route">東京 → 小田原 → 箱根湯本 → 大涌谷／箱根神社（看天氣）→ 箱根湯本 → 小田原 → 東京 → 寶可夢中心 DX → 銀座 → 淺草</p>
       <div class="meta-row"><span class="tag city">箱根</span><span class="tag">新幹線</span><span class="tag">寶可夢中心</span><span class="tag">涮涮鍋晚餐</span><span class="tag sleep">格拉斯麗淺草</span></div>
       <div class="items">
@@ -379,10 +393,12 @@
         <article class="item"><div class="topline"><span class="time reserved">20:30</span><span class="what">武藏別邸 巖流島・棉花糖涮鍋 <span class="booking-date">已預約</span></span></div><p class="note"><mark class="hl">20:30 入場</mark> 銀座七丁目，【棉花糖涮鍋】武藏套餐 8 道，¥6,200／人。</p><div class="links"><a class="btn" href="https://s.tabelog.com/tw/tokyo/A1301/A130101/13141058/" target="_blank" rel="noreferrer">Tabelog 查看／訂位</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Musashi+Bettei+Ganryujima+Ginza" target="_blank" rel="noreferrer">Google Maps</a></div></article>
         <article class="item"><div class="topline"><span class="time">最後</span><span class="what">銀座 → 淺草</span></div><p class="note">銀座線直達淺草。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1229">
-      <h2>2026/12/29（二）｜增上寺・東京鐵塔・秋葉原・生粋燒肉</h2>
+      <details open>
+        <summary><h2>2026/12/29（二）｜增上寺・東京鐵塔・秋葉原・生粋燒肉</h2></summary>
       <p class="route">淺草 → 增上寺 → 東京鐵塔 → 神田明神 → 秋葉原 → 末廣町・生粋 → 淺草</p>
       <div class="meta-row"><span class="tag city">市區</span><span class="tag">步行</span><span class="tag">燒肉晚餐</span><span class="tag sleep">淺草住宿</span></div>
       <div class="items">
@@ -392,10 +408,12 @@
         <article class="item"><div class="topline"><span class="time">接著</span><span class="what">秋葉原電器街</span></div><p class="note">年末可能提早打烊；19:00 走去末廣町。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Akihabara+Electric+Town" target="_blank" rel="noreferrer">Google Maps</a></div></article>
         <article class="item"><div class="topline"><span class="time reserved">19:15</span><span class="what">生粋燒肉晚餐 <span class="booking-date">已預約</span></span></div><p class="note"><mark class="hl">19:15 入場</mark> 夏多布里昂＆松露套餐 13 道，¥11,380／人。末廣町站旁，吃完銀座線直達淺草。</p><div class="links"><a class="btn" href="https://tabelog.com/tw/tokyo/A1311/A131101/13165294/" target="_blank" rel="noreferrer">Tabelog 查看／訂位</a><a class="btn" href="https://maps.app.goo.gl/F2iHhFWkDKSTfo8b8" target="_blank" rel="noreferrer">Google Maps</a></div></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1230">
-      <h2>2026/12/30（三）｜寶可夢中心 DX・丸之內・東京站夜景</h2>
+      <details open>
+        <summary><h2>2026/12/30（三）｜寶可夢中心 DX・丸之內・東京站夜景</h2></summary>
       <p class="route">淺草 → 寶可夢中心 Tokyo DX → 拉麵街午餐 → 東京車站・丸之內逛街 → 夜景・晚餐 → 淺草</p>
       <div class="meta-row"><span class="tag city">丸之內</span><span class="tag">寶可夢中心</span><span class="tag">東京站</span><span class="tag sleep">格拉斯麗淺草</span></div>
       <div class="items">
@@ -418,10 +436,12 @@
         <article class="item"><div class="topline"><span class="time">傍晚</span><span class="what">🌃 東京站・丸之內夜景</span></div><p class="note">日落約 16:35，天黑後再上去；都免費，走路 3–5 分。</p><div class="store-links"><a class="store-chip" href="https://www.google.com/maps/search/?api=1&amp;query=Marunouchi%20Naka-dori" target="_blank" rel="noreferrer">丸之內仲通燈飾（點燈至 24:00）</a><a class="store-chip" href="https://www.google.com/maps/search/?api=1&amp;query=KITTE%20Garden%20%E4%B8%B8%E3%81%AE%E5%86%85" target="_blank" rel="noreferrer">KITTE 屋上庭園 6F（俯瞰紅磚站舍）</a><a class="store-chip" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E4%B8%B8%E3%83%93%E3%83%AB%20%E4%B8%B8%E3%81%AE%E5%86%85%E3%83%8F%E3%82%A6%E3%82%B9" target="_blank" rel="noreferrer">新丸大樓 7F 露台（強風會關）</a></div></article>
         <article class="item"><div class="topline"><span class="time">最後</span><span class="what">回淺草</span></div><p class="note">步行到日本橋站，銀座線直達淺草。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d1231">
-      <h2>2026/12/31（四）｜淺草寺跨年・除夜之鐘</h2>
+      <details open>
+        <summary><h2>2026/12/31（四）｜淺草寺跨年・除夜之鐘</h2></summary>
       <p class="route">淺草飯店 → 雷門 → 淺草寺 → 走回飯店</p>
       <div class="meta-row"><span class="tag city">淺草</span><span class="tag">跨年夜</span><span class="tag">徒步往返</span><span class="tag sleep">淺草住宿</span></div>
       <div class="items">
@@ -444,10 +464,12 @@
         <article class="item"><div class="topline"><span class="time">跨年</span><span class="what">淺草寺跨年・聆聽除夜之鐘・初詣</span></div><p class="note">午夜聽除夜之鐘、參拜；一般遊客不能敲鐘。</p><div class="links"><a class="btn" href="https://www.senso-ji.jp/annual_event/24.html" target="_blank" rel="noreferrer">淺草寺官方活動資訊</a></div></article>
         <article class="item"><div class="topline"><span class="time">跨年後</span><span class="what">依管制動線徒步回飯店</span></div><p class="note">人潮單向管制，回程預留 1 小時。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d0101">
-      <h2>2027/01/01（五）｜晴空塔・東京晴空街道逛街・福袋</h2>
+      <details open>
+        <summary><h2>2027/01/01（五）｜晴空塔・東京晴空街道逛街・福袋</h2></summary>
       <p class="route">淺草 → 東京晴空街道 → 牛嶋神社夜景 → 淺草</p>
       <div class="meta-row"><span class="tag city">晴空塔</span><span class="tag">福袋</span><span class="tag">寶可夢中心</span><span class="tag sleep">淺草住宿</span></div>
       <div class="items">
@@ -465,16 +487,19 @@
         <article class="item"><div class="topline"><span class="time">傍晚</span><span class="what">牛嶋神社・晴空塔夜景</span></div><p class="note">晴空塔步行約 10 分，鳥居和晴空塔可以一起拍；日落約 16:38。<mark class="hl">元旦初詣人多</mark>。</p><div class="links"><a class="btn" href="https://maps.app.goo.gl/hwNvMCsfK8Bw7qgF9" target="_blank" rel="noreferrer">Google Maps</a></div></article>
         <article class="item"><div class="topline"><span class="time">晚上</span><span class="what">走回淺草晚餐</span></div><p class="note">過吾妻橋步行約 15 分；注意元旦不少店家休息。</p></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="d0102">
-      <h2>2027/01/02（六）｜退房・返回台灣</h2>
+      <details open>
+        <summary><h2>2027/01/02（六）｜退房・返回台灣</h2></summary>
       <p class="route">淺草 → 機場 → 桃園</p>
       <div class="meta-row"><span class="tag city">回程日</span><span class="tag">JX801</span><span class="tag">成田機場</span></div>
       <div class="items">
         <article class="item"><div class="topline"><span class="time">09:30 前</span><span class="what">格拉斯麗淺草酒店退房</span></div><p class="note">起飛前 3 小時到成田。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Gracery+Asakusa" target="_blank" rel="noreferrer">Google Maps</a></div></article>
         <article class="item flight-card"><div class="topline"><span class="time">13:45–16:50</span><span class="what">搭乘飛機 <span class="flight-no">✈ JX801</span></span></div><p class="note">成田 → 桃園。</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Narita+International+Airport" target="_blank" rel="noreferrer">成田機場 Google Maps</a></div></article>
       </div>
+      </details>
     </section>
 
     <section class="day" id="notes">
@@ -488,5 +513,17 @@
     </section>
   </main>
   <a class="top-button" href="#" aria-label="回到頁面頂端">↑</a>
+  <script>
+    function expandDay(hash) {
+      const section = document.getElementById(hash.slice(1));
+      const details = section?.querySelector(':scope > details');
+      if (details) details.open = true;
+    }
+
+    document.querySelectorAll('a[href^="#d"]').forEach(link => {
+      link.addEventListener('click', () => expandDay(link.hash));
+    });
+    window.addEventListener('hashchange', () => expandDay(location.hash));
+  </script>
 </body>
 </html>
